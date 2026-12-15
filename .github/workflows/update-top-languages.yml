@@ -17,7 +17,7 @@ jobs:
         uses: soulteary/github-readme-stats-action@v1
         with:
           card: top-langs
-          options: 'username=msmrexe&layout=compact&theme=radical&hide_border=true&border_radius=5&langs_count=8&card_width=340&hide=jupyter%20notebook'
+          options: 'username=msmrexe&layout=compact&theme=radical&hide_border=true&border_radius=5&langs_count=8&card_width=340&hide=jupyter notebook'
           path: assets/stats/top-languages.svg
           token: ${{ secrets.STATS_TOKEN }}
 
