@@ -83,7 +83,7 @@ My core interest lies at the intersection of machine learning and human cognitio
 <table align="center" width="500">
   <tr>
     <td colspan="2" align="center">
-      <img src="assets/stats/profile-details.svg" />
+      <img src="assets/stats/profile-details.svg" alt="Maryam's Profile Details" />
     </td>
   </tr>
   <tr>
@@ -95,10 +95,18 @@ My core interest lies at the intersection of machine learning and human cognitio
   </tr>
   <tr>
     <td width="50%" align="center">
-      <img width="100%" src="assets/stats/repos-per-language.svg" />
+      <img width="100%" src="assets/stats/stats.svg" alt="Maryam's GitHub Stats" />
     </td>
     <td width="50%" align="center">
-      <img width="100%" src="assets/stats/most-commit-language.svg" />
+      <img width="100%" src="assets/stats/productive-time.svg" alt="Maryam's Productive Time" />
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center">
+      <img width="100%" src="assets/stats/repos-per-language.svg" alt="Top Languages by Repo" />
+    </td>
+    <td width="50%" align="center">
+      <img width="100%" src="assets/stats/most-commit-language.svg" alt="Top Languages by Commit" />
     </td>
   </tr>
 </table>
