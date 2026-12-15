@@ -1,7 +1,7 @@
 # 🐳 From Mer to Earth: Greetings, earthling!
 
 <a href="https://maryamrezaee.me" target="_blank">
-  <img src="banner.gif" alt="MR Banner">
+  <img src="assets/banner.gif" alt="MR Banner">
 </a>
 
 I'm a computer science researcher specialising in LLMs and explainable and cognitively-inspired AI. I'm passionate about building models that are not just supposedly powerful but also logically understandable. Though I should add, I do tend to diverge and dabble in a quite a few more passion projects or fascinating algorithmic questions as well. :)
@@ -56,7 +56,7 @@ My core interest lies at the intersection of machine learning and human cognitio
   <details>
     <summary>⠀Design & Illustration</summary>
     <p align="center">
-      <a href="https://www.adobe.com/products/illustrator.html"><img src="adobe-illustrator.svg" height="30" alt="Illustrator"></a>
+      <a href="https://www.adobe.com/products/illustrator.html"><img src="assets/adobe-illustrator.svg" height="30" alt="Illustrator"></a>
       <a href="https://www.adobe.com/products/indesign.html"><img src="https://upload.wikimedia.org/wikipedia/commons/4/48/Adobe_InDesign_CC_icon.svg" height="30" alt="InDesign"></a>
       <a href="https://www.adobe.com/products/photoshop.html"><img src="https://upload.wikimedia.org/wikipedia/commons/a/af/Adobe_Photoshop_CC_icon.svg" height="30" alt="Photoshop"></a>
       <a href="https://www.figma.com/"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/figma/figma-original.svg" height="30" alt="Figma"></a>
@@ -83,22 +83,22 @@ My core interest lies at the intersection of machine learning and human cognitio
 <table align="center" width="500">
   <tr>
     <td colspan="2" align="center">
-      <img src="profile-summary-card-output/radical/0-profile-details.svg" />
+      <img src="assets/stats/profile-details.svg" />
     </td>
   </tr>
   <tr>
     <td colspan="2" align="center">
       <a href="https://github.com/ryo-ma/github-profile-trophy">
-        <img src="trophy.svg" alt="Maryam's Trophies" />
+        <img src="assets/stats/trophy.svg" alt="Maryam's Trophies" />
       </a>
     </td>
   </tr>
   <tr>
     <td width="50%" align="center">
-      <img width="100%" src="profile-summary-card-output/radical/1-repos-per-language.svg" />
+      <img width="100%" src="assets/stats/repos-per-language.svg" />
     </td>
     <td width="50%" align="center">
-      <img width="100%" src="profile-summary-card-output/radical/2-most-commit-language.svg" />
+      <img width="100%" src="assets/stats/most-commit-language.svg" />
     </td>
   </tr>
 </table>
