@@ -113,8 +113,8 @@ My core interest lies at the intersection of machine learning and human cognitio
 
 I'm always excited to connect with fellow researchers, developers, and creative minds. Whether you have a question about my work, spot a fascinating problem, or just want to discuss the future of AI and cognition, please don't hesitate to reach out. You can find me here:
 
-- **Website:** [maryamrezaee.me](https://maryamrezaee.me)
 - **Email:** [ms.maryamrezaee@gmail.com](mailto:ms.maryamrezaee@gmail.com)
+- **Website:** [maryamrezaee.me](https://maryamrezaee.me)
 - **Telegram:** [@msmrexe](https://t.me/msmrexe)
 
 <!--
