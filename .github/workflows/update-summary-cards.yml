@@ -21,6 +21,8 @@ jobs:
           USERNAME: msmrexe
           THEME: radical
           UTC_OFFSET: "3.5"
+          ANIMATION: load
+          DURATION: "1.2"
           AUTO_PUSH: false
 
       - name: Move cards to assets/stats
