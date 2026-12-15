@@ -107,8 +107,6 @@ My core interest lies at the intersection of machine learning and human cognitio
 
 <br>
 
----
-
 ## 📫 Get In Touch
 
 I'm always excited to connect with fellow researchers, developers, and creative minds. Whether you have a question about my work, spot a fascinating problem, or just want to discuss the future of AI and cognition, please don't hesitate to reach out. You can find me here:
