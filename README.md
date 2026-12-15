@@ -86,15 +86,13 @@ My core interest lies at the intersection of machine learning and human cognitio
       <img src="profile-summary-card-output/radical/0-profile-details.svg" />
     </td>
   </tr>
-  <!--
   <tr>
     <td colspan="2" align="center">
       <a href="https://github.com/ryo-ma/github-profile-trophy">
-        <img src="https://YOUR-TROPHY-APP.vercel.app/?username=msmrexe&theme=radical&no-frame=true&no-bg=true&margin-w=4&title=Organizations,Commits,Repositories,Stars,Experience&column=5" alt="Maryam's Trophies" />
+        <img src="trophy.svg" alt="Maryam's Trophies" />
       </a>
     </td>
   </tr>
-  -->
   <tr>
     <td width="50%" align="center">
       <img width="100%" src="profile-summary-card-output/radical/1-repos-per-language.svg" />
