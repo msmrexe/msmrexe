@@ -80,33 +80,30 @@ My core interest lies at the intersection of machine learning and human cognitio
 
 <br>
 
-<table align="center" width="500">
+<table align="center" width="700">
   <tr>
-    <td colspan="2" align="center">
-      <img src="assets/stats/profile-details.svg" alt="Maryam's Profile Details" />
+    <td colspan="3" align="center">
+      <img width="100%" src="assets/stats/profile-details.svg" alt="Maryam's Profile Details" />
     </td>
   </tr>
   <tr>
-    <td colspan="2" align="center">
+    <td colspan="3" align="center">
       <a href="https://github.com/ryo-ma/github-profile-trophy">
         <img src="assets/stats/trophy.svg" alt="Maryam's Trophies" />
       </a>
     </td>
   </tr>
   <tr>
-    <td width="50%" align="center">
+    <td width="33.33%" align="center">
       <img width="100%" src="assets/stats/stats.svg" alt="Maryam's GitHub Stats" />
     </td>
-    <td width="50%" align="center">
+    <td width="33.33%" align="center">
       <img width="100%" src="assets/stats/productive-time.svg" alt="Maryam's Productive Time" />
     </td>
-  </tr>
-  <tr>
-    <td width="50%" align="center">
-      <img width="100%" src="assets/stats/repos-per-language.svg" alt="Top Languages by Repo" />
-    </td>
-    <td width="50%" align="center">
-      <img width="100%" src="assets/stats/most-commit-language.svg" alt="Top Languages by Commit" />
+    <td width="33.33%" align="center">
+      <a href="https://github.com/anuraghazra/github-readme-stats">
+        <img width="100%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=msmrexe&layout=compact&theme=radical&hide_border=true&border_radius=5&langs_count=8&card_width=340&hide=jupyter%20notebook" alt="Maryam's Top Languages" />
+      </a>
     </td>
   </tr>
 </table>
@@ -120,28 +117,6 @@ I'm always excited to connect with fellow researchers, developers, and creative 
 - **Email:** [ms.maryamrezaee@gmail.com](mailto:ms.maryamrezaee@gmail.com)
 - **Website:** [maryamrezaee.me](https://maryamrezaee.me)
 - **Telegram:** [@msmrexe](https://t.me/msmrexe)
-
-<!--
-<a href="https://github.com/anuraghazra/github-readme-stats">
-  <img 
-    align="center" 
-    height="100"
-    src="https://github-readme-stats.vercel.app/api?username=msmrexe&show_icons=true&theme=radical&count_private=true&hide=issues,prs" 
-    alt="Maryam's GitHub Stats"
-  />
-</a>
-
-<div align="center">
-  <a href="https://github.com/anuraghazra/github-readme-stats">
-    <img 
-      align="center" 
-      width="300"
-      src="https://github-readme-stats.vercel.app/api/top-langs/?username=msmrexe&layout=compact&theme=radical&hide=jupyter%20notebook" 
-      alt="Maryam's Top Languages"
-    />
-  </a>
-</div>
--->
 
 <!--
 ---

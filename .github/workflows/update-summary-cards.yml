@@ -21,15 +21,12 @@ jobs:
           USERNAME: msmrexe
           THEME: radical
           UTC_OFFSET: "3.5"
-          EXCLUDE: "Jupyter Notebook"
           AUTO_PUSH: false
 
       - name: Move cards to assets/stats
         run: |
           mkdir -p assets/stats
           mv profile-summary-card-output/radical/0-profile-details.svg assets/stats/profile-details.svg
-          mv profile-summary-card-output/radical/1-repos-per-language.svg assets/stats/repos-per-language.svg
-          mv profile-summary-card-output/radical/2-most-commit-language.svg assets/stats/most-commit-language.svg
           mv profile-summary-card-output/radical/3-stats.svg assets/stats/stats.svg
           mv profile-summary-card-output/radical/4-productive-time.svg assets/stats/productive-time.svg
           rm -rf profile-summary-card-output
