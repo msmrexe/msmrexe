@@ -4,14 +4,22 @@
   <img src="banner.gif" alt="MR Banner">
 </a>
 
-I'm a computer science researcher specialising in LLM Interpretability and Cognitively-Inspired AI. I'm passionate about building models that are not only powerful but also logically understandable. Though I should add, I do tend to diverge and dabble in a quite a few more passion projects or fascinating algorithmic questions as well. :)
+I'm a computer science researcher specialising in LLMs and explainable and cognitively-inspired AI. I'm passionate about building models that are not just supposedly powerful but also logically understandable. Though I should add, I do tend to diverge and dabble in a quite a few more passion projects or fascinating algorithmic questions as well. :)
+
+<p align="center">
+  <a href="https://orcid.org/0009-0001-9170-4921" target="_blank"><img src="https://img.shields.io/badge/ORCID-0009--0001--9170--4921-242238?style=for-the-badge&logo=orcid&logoColor=a9fef7&labelColor=141321" alt="ORCID" /></a>
+  &nbsp;
+  <a href="https://scholar.google.com/citations?user=XZh5E7IAAAAJ" target="_blank"><img src="https://img.shields.io/badge/Google_Scholar-Citations-242238?style=for-the-badge&logo=googlescholar&logoColor=fe428e&labelColor=141321" alt="Google Scholar" /></a>
+  &nbsp;
+  <a href="https://arxiv.org/a/rezaee_m_1.html" target="_blank"><img src="https://img.shields.io/badge/arXiv-Preprints-242238?style=for-the-badge&logo=arxiv&logoColor=f8d847&labelColor=141321" alt="arXiv" /></a>
+</p>
 
 ### Current Highlights of My Life
 
-- 🔎 Finishing my Master's thesis on *generative model interpretability* (the repository is still private, whoops).
-- 🧠 Leading the design of an extremely fun and challenging *educational C.S. game* for undergraduate students.
+- 🔎 Finished my M.Sc. in CS at Sharif (defended Aug 2026, *Passed with Excellence*) on *generative model interpretability*—including **ESCI** for black-box LLM attribution (yes, the code is still private, whoops).
+- 🧠 Working on **Arc-CBM** (prototype-grounded visual auditing) and **SemEval-2027** shared tasks on inference-time cross-lingual steering and multi-turn agent risk.
 - 🔭 Exploring *concept-based interpretability* methods for RAG systems as a research mentor.
-- 🤖 And of course, beginning my journey into *Neurosymbolic AI* for my future PhD.
+- 🤖 And of course, **currently applying for PhD positions** in Explainable, Multimodal, and Neurosymbolic AI.
 
 ## About Me
 
@@ -78,13 +86,15 @@ My core interest lies at the intersection of machine learning and human cognitio
       <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=msmrexe&theme=radical" />
     </td>
   </tr>
+  <!--
   <tr>
     <td colspan="2" align="center">
       <a href="https://github.com/ryo-ma/github-profile-trophy">
-        <img src="https://github-profile-trophy.vercel.app/?username=msmrexe&theme=radical&no-frame=true&no-bg=true&margin-w=4&title=Organizations,Commits,Repositories,Stars,Experience&column=5" alt="Maryam's Trophies" />
+        <img src="https://YOUR-TROPHY-APP.vercel.app/?username=msmrexe&theme=radical&no-frame=true&no-bg=true&margin-w=4&title=Organizations,Commits,Repositories,Stars,Experience&column=5" alt="Maryam's Trophies" />
       </a>
     </td>
   </tr>
+  -->
   <tr>
     <td width="50%" align="center">
       <img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=msmrexe&theme=radical" />
@@ -97,24 +107,15 @@ My core interest lies at the intersection of machine learning and human cognitio
 
 <br>
 
-<!--
-<p align="center">
-  <img width="98%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=msmrexe&theme=radical" alt="Profile Details" />
-</p>
+---
 
-<div align="center">
-  <a href="https://github.com/ryo-ma/github-profile-trophy">
-    <img width="98%" src="https://github-profile-trophy.vercel.app/?username=msmrexe&theme=radical&no-frame=true&no-bg=true&margin-w=4&title=Organizations,Commits,Repositories,Stars,Experience&column=5" alt="Maryam's Trophies" />
-  </a>
-</div>
+## 📫 Get In Touch
 
-<br>
+I'm always excited to connect with fellow researchers, developers, and creative minds. Whether you have a question about my work, spot a fascinating problem, or just want to discuss the future of AI and cognition, please don't hesitate to reach out. You can find me here:
 
-<p align="center">
-  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=msmrexe&theme=radical" alt="Repos per Language" />
-  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=msmrexe&theme=radical" alt="Most Commits" />
-</p>
--->
+- **Website:** [maryamrezaee.me](https://maryamrezaee.me)
+- **Email:** [ms.maryamrezaee@gmail.com](mailto:ms.maryamrezaee@gmail.com)
+- **Telegram:** [@msmrexe](https://t.me/msmrexe)
 
 <!--
 <a href="https://github.com/anuraghazra/github-readme-stats">
@@ -125,9 +126,8 @@ My core interest lies at the intersection of machine learning and human cognitio
     alt="Maryam's GitHub Stats"
   />
 </a>
--->
 
-<!-- <div align="center">
+<div align="center">
   <a href="https://github.com/anuraghazra/github-readme-stats">
     <img 
       align="center" 
@@ -136,17 +136,8 @@ My core interest lies at the intersection of machine learning and human cognitio
       alt="Maryam's Top Languages"
     />
   </a>
-</div> -->
-
----
-
-## 📫 Get In Touch
-
-I'm always excited to connect with fellow researchers, developers, and creative minds. Whether you have a question about my work, spot a fascinating problem, or just want to discuss the future of AI and cognition, please don't hesitate to reach out. You can find me here:
-
-- **Website:** [maryamrezaee.me](https://maryamrezaee.me)
-- **Email:** [ms.maryamrezaee@gmail.com](mailto:ms.maryamrezaee@gmail.com)
-- **Telegram:** [@msmrexe](https://t.me/msmrexe)
+</div>
+-->
 
 <!--
 ---
