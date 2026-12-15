@@ -83,7 +83,7 @@ My core interest lies at the intersection of machine learning and human cognitio
 <table align="center" width="500">
   <tr>
     <td colspan="2" align="center">
-      <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=msmrexe&theme=radical" />
+      <img src="profile-summary-card-output/radical/0-profile-details.svg" />
     </td>
   </tr>
   <!--
@@ -97,10 +97,10 @@ My core interest lies at the intersection of machine learning and human cognitio
   -->
   <tr>
     <td width="50%" align="center">
-      <img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=msmrexe&theme=radical" />
+      <img width="100%" src="profile-summary-card-output/radical/1-repos-per-language.svg" />
     </td>
     <td width="50%" align="center">
-      <img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=msmrexe&theme=radical" />
+      <img width="100%" src="profile-summary-card-output/radical/2-most-commit-language.svg" />
     </td>
   </tr>
 </table>
