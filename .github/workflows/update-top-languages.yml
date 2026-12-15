@@ -1,0 +1,30 @@
+name: Update Top Languages
+
+on:
+  schedule:
+    - cron: "0 0 * * *"
+  workflow_dispatch:
+
+jobs:
+  update-top-languages:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Generate top languages card
+        uses: soulteary/github-readme-stats-action@v1
+        with:
+          card: top-langs
+          options: 'username=msmrexe&layout=compact&theme=radical&hide_border=true&border_radius=5&langs_count=8&card_width=340&hide=jupyter%20notebook'
+          path: assets/stats/top-languages.svg
+          token: ${{ secrets.STATS_TOKEN }}
+
+      - name: Commit and push top languages card
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/stats/top-languages.svg
+          git commit -m "chore: update top languages" || exit 0
+          git push

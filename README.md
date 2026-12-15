@@ -83,7 +83,9 @@ My core interest lies at the intersection of machine learning and human cognitio
 <table align="center" width="700">
   <tr>
     <td colspan="3" align="center">
-      <img width="100%" src="assets/stats/profile-details.svg" alt="Maryam's Profile Details" />
+      <a href="https://github.com/vn7n24fzkq/github-profile-summary-cards">
+        <img width="100%" src="assets/stats/profile-details.svg" alt="Maryam's Profile Details" />
+      </a>
     </td>
   </tr>
   <tr>
@@ -95,14 +97,18 @@ My core interest lies at the intersection of machine learning and human cognitio
   </tr>
   <tr>
     <td width="33.33%" align="center">
-      <img width="100%" src="assets/stats/stats.svg" alt="Maryam's GitHub Stats" />
-    </td>
-    <td width="33.33%" align="center">
-      <img width="100%" src="assets/stats/productive-time.svg" alt="Maryam's Productive Time" />
+      <a href="https://github.com/vn7n24fzkq/github-profile-summary-cards">
+        <img width="100%" src="assets/stats/stats.svg" alt="Maryam's GitHub Stats" />
+      </a>
     </td>
     <td width="33.33%" align="center">
       <a href="https://github.com/anuraghazra/github-readme-stats">
-        <img width="100%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=msmrexe&layout=compact&theme=radical&hide_border=true&border_radius=5&langs_count=8&card_width=340&hide=jupyter%20notebook" alt="Maryam's Top Languages" />
+        <img width="100%" src="assets/stats/top-languages.svg" alt="Maryam's Top Languages" />
+      </a>
+    </td>
+    <td width="33.33%" align="center">
+      <a href="https://github.com/vn7n24fzkq/github-profile-summary-cards">
+        <img width="100%" src="assets/stats/productive-time.svg" alt="Maryam's Productive Time" />
       </a>
     </td>
   </tr>
