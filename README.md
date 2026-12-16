@@ -22,10 +22,10 @@ It is I, Mer the Merry. I’m a computer science researcher who specialises in L
 
 ### Life Highlights
 
-- 🔎 Finished my MSc in CS at Sharif (defended Aug 2026, *Passed with Excellence*) on *generative model interpretability*—including **ESCI** for black-box LLM attribution (yes, the code is still private, whoops).
+- 🎓 Finished my MSc in CS at Sharif (defended Aug 2026, *Passed with Excellence*) on *generative model interpretability*—including **ESCI** for black-box LLM attribution (yes, the code is still private, whoops).
 - 🧠 Working on **Arc-CBM** (prototype-grounded visual auditing) and **SemEval-2027** shared tasks on inference-time cross-lingual steering and multi-turn agent risk.
-- 🔭 Exploring *concept-based interpretability* methods for RAG systems as a research mentor.
-- 🤖 And of course, **currently applying for PhD positions** in Explainable, Multimodal, and Neurosymbolic AI.
+- 🔎 Exploring *concept-based interpretability* methods for RAG systems as a research mentor.
+- 🎯 And of course, **currently applying for PhD positions** in Explainable, Multimodal, and Neurosymbolic AI.
 
 <br>
 
