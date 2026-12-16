@@ -4,7 +4,7 @@
   <img src="assets/banner.gif" alt="MR Banner">
 </a>
 
-<br>
+<br/>
 
 <p align="center">
   <a href="https://orcid.org/0009-0001-9170-4921" target="_blank"><img src="https://img.shields.io/badge/ORCID-0009--0001--9170--4921-242238?style=for-the-badge&logo=orcid&logoColor=a9fef7&labelColor=141321" alt="ORCID" /></a>
@@ -19,7 +19,7 @@ It is I, Mer the Merry. I’m a computer science researcher who specialises in L
 **P.S.** AI isn’t all there is to my life, though—who can only work on one thing, really? More often than not, you’d find me multitasking, working on passion projects, fixing random problems I run into, developing tools for myself and other developers, and exploring fascinating algorithmic questions, among other things. So, feel free to click around.
 
 
-## ✨ Life Highlights
+## ✨ My Life Highlights
 
 - 🔎 Finished my MSc in CS at Sharif (defended Aug 2026, *Passed with Excellence*) on *generative model interpretability*—including **ESCI** for black-box LLM attribution (yes, the code is still private, whoops).
 - 🧠 Working on **Arc-CBM** (prototype-grounded visual auditing) and **SemEval-2027** shared tasks on inference-time cross-lingual steering and multi-turn agent risk.
