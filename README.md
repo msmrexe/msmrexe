@@ -4,8 +4,8 @@
   <img src="assets/banner.gif" alt="MR Banner">
 </a>
 
-<br/>
-<br/>
+<br>
+<br>
 
 <p align="center">
   <a href="https://orcid.org/0009-0001-9170-4921" target="_blank"><img src="https://img.shields.io/badge/ORCID-0009--0001--9170--4921-242238?style=for-the-badge&logo=orcid&logoColor=a9fef7&labelColor=141321" alt="ORCID" /></a>
@@ -19,6 +19,8 @@ It is I, Mer the Merry. I’m a computer science researcher who specialises in L
 
 **P.S.** AI isn’t all there is to my life, though—who can only work on one thing, really? More often than not, you’d find me multitasking, working on passion projects, fixing random problems I run into, developing tools for myself and other developers, and exploring fascinating algorithmic questions, among other things. So, feel free to click around.
 
+<br>
+
 
 ## ✨ My Life Highlights
 
@@ -26,6 +28,8 @@ It is I, Mer the Merry. I’m a computer science researcher who specialises in L
 - 🧠 Working on **Arc-CBM** (prototype-grounded visual auditing) and **SemEval-2027** shared tasks on inference-time cross-lingual steering and multi-turn agent risk.
 - 🔭 Exploring *concept-based interpretability* methods for RAG systems as a research mentor.
 - 🤖 And of course, **currently applying for PhD positions** in Explainable, Multimodal, and Neurosymbolic AI.
+
+<br>
 
 
 ## 🛠️ My Tech Stack
@@ -81,6 +85,9 @@ Click to expand each category:
   </details>
 </blockquote>
 
+<br>
+
+
 ## 🧮 My GitHub Stats
 
 <br>
@@ -120,6 +127,7 @@ Click to expand each category:
 </table>
 
 <br>
+
 
 ## 📫 Get In Touch
 
