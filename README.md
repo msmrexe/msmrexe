@@ -19,10 +19,8 @@ It is I, Mer the Merry. I’m a computer science researcher who specialises in L
 
 **P.S.** AI isn’t all there is to my life, though—who can only work on one thing, really? More often than not, you’d find me multitasking, working on passion projects, fixing random problems I run into, developing tools for myself and other developers, and exploring fascinating algorithmic questions, among other things. So, feel free to click around.
 
-<br>
 
-
-## ✨ My Life Highlights
+### Life Highlights
 
 - 🔎 Finished my MSc in CS at Sharif (defended Aug 2026, *Passed with Excellence*) on *generative model interpretability*—including **ESCI** for black-box LLM attribution (yes, the code is still private, whoops).
 - 🧠 Working on **Arc-CBM** (prototype-grounded visual auditing) and **SemEval-2027** shared tasks on inference-time cross-lingual steering and multi-turn agent risk.
@@ -137,22 +135,4 @@ I’m always up for connecting with fellow researchers, developers, critics, and
 - **Website:** [maryamrezaee.me](https://maryamrezaee.me)
 - **Telegram:** [@msmrexe](https://t.me/msmrexe)
 
-
-<!--
-
-## Featured Projects
-
-### 🔬 AI Research
-- **[Concept-Based Interpretability for RAG](link-to-repo)**: My ongoing research on using concept vectors to understand what RAG models retrieve and generate.
-- **[Master's Thesis: Interpretability in LLMs](link-to-repo-or-website)**: Investigating the internal mechanisms of output generation in large language models.
-- **[ESCI: Energy-Based Concept Interpretation](link-to-repo)**: A framework for interpreting black-box LLM responses.
-
-### 💻 University & Course Projects
-- **[Image Colorization with VAEs](link-to-repo)**: A project from my M.S. Machine Learning course implementing a Variational Autoencoder for image colorization.
-- **[PostgreSQL Database Project](link-to-repo)**: Designed and implemented a relational database for a mathematical databases course.
-- **[RSA Encryption in Python](link-to-repo)**: A from-scratch implementation of the RSA encryption algorithm.
-
-### 🎨 Creative & Passion Projects
-- **[My-Cool-Theme for VSCode](link-to-repo-or-marketplace)**: A popular dark theme I developed for Visual Studio Code.
-
--->
+<br>
