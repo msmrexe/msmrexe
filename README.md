@@ -1,10 +1,10 @@
-# 🐳 From Mer to Earth: Greetings, earthling!
+# 🐳 From Mer to Earth: Greetings, Earthling!
 
 <a href="https://maryamrezaee.me" target="_blank">
   <img src="assets/banner.gif" alt="MR Banner">
 </a>
 
-I'm a computer science researcher specialising in LLMs and explainable and cognitively-inspired AI. I'm passionate about building models that are not just supposedly powerful but also logically understandable. Though I should add, I do tend to diverge and dabble in a quite a few more passion projects or fascinating algorithmic questions as well. :)
+<br>
 
 <p align="center">
   <a href="https://orcid.org/0009-0001-9170-4921" target="_blank"><img src="https://img.shields.io/badge/ORCID-0009--0001--9170--4921-242238?style=for-the-badge&logo=orcid&logoColor=a9fef7&labelColor=141321" alt="ORCID" /></a>
@@ -14,18 +14,22 @@ I'm a computer science researcher specialising in LLMs and explainable and cogni
   <a href="https://arxiv.org/a/rezaee_m_1.html" target="_blank"><img src="https://img.shields.io/badge/arXiv-Preprints-242238?style=for-the-badge&logo=arxiv&logoColor=f8d847&labelColor=141321" alt="arXiv" /></a>
 </p>
 
-### Current Highlights of My Life
+It is I, Mer the Merry. I’m a computer science researcher who specialises in LLMs and MLLMs, explainable and cognitively-inspired AI, and any and all ideas that make AI more trustworthy, reliable, accessible, and democratic. My main focus is building models not just to be supposedly powerful, but rather logical and understandable—in other words, making them *think* better. You could say I disagree with the concept of taking shortcuts to rush to a solution; a model that does that is as likely to make you jump off a cliff. I guess the same applies to humans. :)
 
-- 🔎 Finished my M.Sc. in CS at Sharif (defended Aug 2026, *Passed with Excellence*) on *generative model interpretability*—including **ESCI** for black-box LLM attribution (yes, the code is still private, whoops).
+**P.S.** AI isn’t all there is to my life, though—who can only work on one thing, really? More often than not, you’d find me multitasking, working on passion projects, fixing random problems I run into, developing tools for myself and other developers, and exploring fascinating algorithmic questions, among other things. So, feel free to click around.
+
+
+## ✨ Life Highlights
+
+- 🔎 Finished my MSc in CS at Sharif (defended Aug 2026, *Passed with Excellence*) on *generative model interpretability*—including **ESCI** for black-box LLM attribution (yes, the code is still private, whoops).
 - 🧠 Working on **Arc-CBM** (prototype-grounded visual auditing) and **SemEval-2027** shared tasks on inference-time cross-lingual steering and multi-turn agent risk.
 - 🔭 Exploring *concept-based interpretability* methods for RAG systems as a research mentor.
 - 🤖 And of course, **currently applying for PhD positions** in Explainable, Multimodal, and Neurosymbolic AI.
 
-## About Me
 
-My core interest lies at the intersection of machine learning and human cognition; I've been diving deeply into both, and mean to merge conceptual models of the human cognition with the design of ML systems to improve how models *think* and hopefully perform. When I'm not working on research, I enjoy creative coding, developing tools for other developers (like VSCode themes), and applying mathematical concepts to practical programming challenges.
+## 🛠️ My Tech Stack
 
-### 🛠️ My Tech Stack
+Click to expand each category:
 
 <blockquote>
   <details>
@@ -76,7 +80,7 @@ My core interest lies at the intersection of machine learning and human cognitio
   </details>
 </blockquote>
 
-## My GitHub Stats
+## 🧮 My GitHub Stats
 
 <br>
 
@@ -118,33 +122,14 @@ My core interest lies at the intersection of machine learning and human cognitio
 
 ## 📫 Get In Touch
 
-I'm always excited to connect with fellow researchers, developers, and creative minds. Whether you have a question about my work, spot a fascinating problem, or just want to discuss the future of AI and cognition, please don't hesitate to reach out. You can find me here:
+I’m always up for connecting with fellow researchers, developers, critics, and creative minds. Whether you have a question, see a fun problem, or just want to discuss the future of AI and even cognition, I’m waiting! You can find me here:
 
 - **Email:** [ms.maryamrezaee@gmail.com](mailto:ms.maryamrezaee@gmail.com)
 - **Website:** [maryamrezaee.me](https://maryamrezaee.me)
 - **Telegram:** [@msmrexe](https://t.me/msmrexe)
 
+
 <!--
----
-
-### 🌱 My Core Research Interests
-
-* LLM Interpretability & Explainable AI (XAI)
-* Cognitively-Inspired AI
-* Neurosymbolic Architectures
-* Human-Aligned Reasoning
-* Symbolic Program Generation
-* Robustness in Neural Models
-
----
-
-### 🚀 What I'm Currently Working On
-
-* My MSc thesis on [Briefly state your thesis topic]
-* A project involving [Your project on program generation or another key project]
-* Exploring [A new topic or tool you're learning, e.g., "JAX" or "Causal Inference"]
-
----
 
 ## Featured Projects
 
