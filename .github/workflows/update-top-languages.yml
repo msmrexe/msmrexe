@@ -13,13 +13,16 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
-      - name: Generate top languages card
-        uses: soulteary/github-readme-stats-action@v1
+      - name: Setup Node.js 22
+        uses: actions/setup-node@v4
         with:
-          card: top-langs
-          options: 'username=msmrexe&layout=compact&theme=radical&hide_border=true&border_radius=5&langs_count=8&card_width=340&hide=jupyter notebook'
-          path: assets/stats/top-languages.svg
-          token: ${{ secrets.STATS_TOKEN }}
+          node-version: 22
+
+      - name: Generate top languages card (all owned + org repos)
+        env:
+          GITHUB_USERNAME: msmrexe
+          STATS_TOKEN: ${{ secrets.STATS_TOKEN }}
+        run: node .github/scripts/generate-top-languages.mjs
 
       - name: Commit and push top languages card
         run: |
