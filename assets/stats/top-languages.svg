@@ -65,14 +65,14 @@
           data-testid="lang-progress"
           x="0.00"
           y="0"
-          width="113.23"
+          width="113.24"
           height="8"
           fill="#3572A5"
         />
         <rect
           mask="url(#rect-mask)"
           data-testid="lang-progress"
-          x="113.23"
+          x="113.24"
           y="0"
           width="91.24"
           height="8"
